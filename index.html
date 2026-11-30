@@ -3,323 +3,333 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
 <title>GenAI Mastery Program</title>
-<meta name="description" content="Crisil GenAI Mastery Program - 40 hrs formal learning + 16 hrs embedded expert consulting. Production engineering track by NIIT Enterprise.">
+<meta name="description" content="Mastery - Generative AI Learning Program for Crisil. 40 hrs formal learning + 16 hrs embedded expert consulting. Designed by NIIT.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#FFFFFF; --surface:#F5F7FA; --card:#FFFFFF; --ink:#121821; --muted:#5B6773; --line:#E1E6EC;
-  --navy:#0E1624; --navy-2:#162238; --blue:#0061B4; --blue-soft:#E7F0FA;
-  --green:#02F576; --green-t:#0A7A3D; --green-soft:#E5FBEF;
-  --amber:#B86E00; --amber-soft:#FFF3DF; --violet:#5B3FD1; --violet-soft:#EEEAFE; --rose:#C2255C; --rose-soft:#FDE8EF;
-  --shadow:0 1px 2px rgba(14,22,36,.06),0 8px 24px rgba(14,22,36,.06);
-}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --bg:#0B111C; --surface:#111A2A; --card:#142036; --ink:#E8EDF4; --muted:#9AA7B6; --line:#24324A;
-    --navy:#060B14; --navy-2:#0F1A2C; --blue:#5AA9F0; --blue-soft:#13294A;
-    --green:#02F576; --green-t:#3DDC8A; --green-soft:#0F2E21;
-    --amber:#F0B45A; --amber-soft:#3A2A10; --violet:#A996FF; --violet-soft:#241C4D; --rose:#FF7AA6; --rose-soft:#3A1526;
-    --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#0B111C; --surface:#111A2A; --card:#142036; --ink:#E8EDF4; --muted:#9AA7B6; --line:#24324A;
-  --navy:#060B14; --navy-2:#0F1A2C; --blue:#5AA9F0; --blue-soft:#13294A;
-  --green:#02F576; --green-t:#3DDC8A; --green-soft:#0F2E21;
-  --amber:#F0B45A; --amber-soft:#3A2A10; --violet:#A996FF; --violet-soft:#241C4D; --rose:#FF7AA6; --rose-soft:#3A1526;
-  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.25);
+  --bg:#FFFFFF; --paper:#FAF7F2; --card:#FFFFFF; --ink:#1C2430; --muted:#5C6672; --line:#E6E2DA; --line2:#ECEFF3;
+  --niit:#0061AF; --niit-dk:#004C8A; --blue-soft:#EAF2FA; --blue-mid:#CFE1F3;
+  --green:#0B8A4B; --green-soft:#E8F5EE;
+  --amber:#B0620F; --amber-soft:#FBEFDF; --violet:#5646B8; --violet-soft:#EFECFB; --rose:#B3285E; --rose-soft:#FBEAF0;
+  --shadow:0 1px 2px rgba(28,36,48,.05),0 6px 20px rgba(28,36,48,.05);
+  --serif:'Fraunces',Georgia,'Times New Roman',serif;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:var(--blue)}
-.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Source Sans 3',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--niit)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 28px}
 @media (max-width:640px){.wrap{padding:0 16px}}
-h1,h2,h3{line-height:1.15;margin:0;letter-spacing:-.02em}
-h2{font-size:clamp(28px,4vw,40px);font-weight:800}
+h1,h2,h3{margin:0;line-height:1.15;color:var(--ink)}
+h1,h2{font-family:var(--serif);font-weight:600;letter-spacing:-.015em}
+h2{font-size:clamp(28px,3.6vw,40px)}
 h3{font-size:19px;font-weight:700}
-.eyebrow{font:500 12px/1 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
-.lead{font-size:18px;color:var(--muted);max-width:760px;margin:14px 0 0}
-section{padding:88px 0}
-section.alt{background:var(--surface)}
-@media (max-width:640px){section{padding:60px 0}}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:14px;font-weight:700;color:var(--niit);margin-bottom:14px}
+.eyebrow .n{font-family:var(--serif);font-size:15px;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--niit);display:grid;place-items:center}
+.lead{font-size:18.5px;color:var(--muted);max-width:760px;margin:14px 0 0}
+section{padding:84px 0}
+section.alt{background:var(--paper)}
+@media (max-width:640px){section{padding:56px 0}}
+.lbl{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
 
-/* nav */
-nav.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--navy) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.08)}
-nav.top .wrap{display:flex;align-items:center;gap:24px;height:60px}
-.brand{color:#fff;font-weight:800;text-decoration:none;letter-spacing:-.01em;white-space:nowrap}
-.brand b{color:var(--green)}
-.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
+/* header */
+nav.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line2)}
+nav.top .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.logo{height:26px;width:auto;display:block}
+.brandline{display:flex;align-items:center;gap:14px;text-decoration:none}
+.brandline span{font-size:13px;font-weight:600;color:var(--muted);border-left:1px solid var(--line);padding-left:14px;white-space:nowrap}
+.links{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin-left:auto}
 .links::-webkit-scrollbar{display:none}
-.links a{color:#C6D0DD;text-decoration:none;font-size:14px;font-weight:600;padding:8px 12px;border-radius:8px;white-space:nowrap}
-.links a:hover{color:#fff;background:rgba(255,255,255,.08)}
-@media (max-width:820px){.links{display:none}}
+.links a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:600;padding:8px 11px;border-radius:8px;white-space:nowrap}
+.links a:hover{background:var(--blue-soft);color:var(--niit)}
+@media (max-width:900px){.links{display:none}}
+@media (max-width:420px){.brandline span{display:none}}
 
 /* hero */
-.hero{background:radial-gradient(1200px 500px at 80% -10%,rgba(2,245,118,.18),transparent 60%),radial-gradient(900px 500px at 0% 110%,rgba(0,97,180,.45),transparent 60%),var(--navy);color:#fff;padding:96px 0 0;overflow:hidden;position:relative}
-.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(#000,transparent 85%)}
-.hero .wrap{position:relative}
-.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(2,245,118,.45);color:var(--green);border-radius:999px;padding:6px 14px;font:500 12px/1 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase}
-.pill i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
-.hero h1{font-size:clamp(40px,7vw,80px);font-weight:800;margin:22px 0 0;max-width:980px}
-.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--green),#7CF7FF);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p.sub{font-size:clamp(17px,2vw,21px);color:#B9C5D4;max-width:760px;margin:22px 0 0}
-.hero .client{margin-top:28px;color:#8FA0B5;font-size:14px}
-.hero .client b{color:#fff}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.1);border-radius:16px;overflow:hidden;margin:56px 0 0}
-.stat{background:var(--navy-2);padding:24px}
-.stat .v{font-size:40px;font-weight:800;letter-spacing:-.03em}
-.stat .v small{font-size:18px;color:#8FA0B5;font-weight:700}
-.stat .k{color:#9FB0C4;font-size:14px}
-.stat.g .v{color:var(--green)}
-@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}.stat .v{font-size:32px}}
-.ribbon{margin-top:56px;border-top:1px solid rgba(255,255,255,.1);padding:18px 0;display:flex;gap:28px;flex-wrap:wrap;color:#9FB0C4;font-size:14px}
-.ribbon span:before{content:"✓";color:var(--green);margin-right:8px;font-weight:800}
+.hero{padding:72px 0 64px;background:linear-gradient(180deg,var(--blue-soft),#fff 70%)}
+.hero-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:center}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr;gap:36px}}
+.kicker{display:inline-block;font-size:14px;font-weight:700;color:var(--niit);background:#fff;border:1px solid var(--blue-mid);border-radius:999px;padding:6px 14px}
+.hero h1{font-size:clamp(38px,5.6vw,62px);margin:22px 0 0}
+.uline{position:relative;white-space:nowrap;color:var(--niit)}
+.uline svg{position:absolute;left:-2%;bottom:-.18em;width:104%;height:.38em;overflow:visible}
+.hero p.sub{font-size:19px;color:var(--muted);margin:24px 0 0;max-width:600px}
+.for{display:flex;align-items:center;gap:12px;margin-top:28px;font-size:15px;color:var(--muted)}
+.for b{color:var(--ink);font-size:17px}
+.for i{width:36px;height:1.5px;background:var(--line)}
+.glance{background:#fff;border:1px solid var(--line);border-radius:20px;padding:28px;box-shadow:var(--shadow);transform:rotate(.6deg)}
+.glance h3{font-family:var(--serif);font-weight:600;font-size:22px;margin-bottom:16px}
+.glance .row{display:flex;justify-content:space-between;align-items:baseline;padding:12px 0;border-top:1px dashed var(--line)}
+.glance .row span{color:var(--muted);font-size:15.5px}
+.glance .row b{font-family:var(--serif);font-size:28px;font-weight:600;color:var(--ink)}
+.glance .row.tot b{color:var(--niit)}
+.glance .note{margin-top:14px;font-size:14px;color:var(--muted);background:var(--paper);border-radius:10px;padding:10px 12px}
 
-/* objective banner */
-.objective{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
-.quote{border-left:4px solid var(--green);padding:6px 0 6px 24px;font-size:clamp(20px,2.4vw,26px);font-weight:700;letter-spacing:-.01em}
-.quote small{display:block;font-size:14px;color:var(--muted);font-weight:500;margin-top:12px}
-.shift{display:grid;gap:10px}
-.shift div{display:grid;grid-template-columns:1fr 28px 1fr;align-items:center;gap:8px;font-size:15px}
-.shift .from{color:var(--muted);text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--muted) 50%,transparent)}
-.shift .arrow{color:var(--green-t);font-weight:800;text-align:center}
-.shift .to{font-weight:700;background:var(--green-soft);color:var(--green-t);padding:8px 12px;border-radius:10px}
+/* letter */
+.letter{max-width:820px;margin:0 auto;background:#fff;border:1px solid var(--line);border-radius:6px;padding:44px 52px;box-shadow:var(--shadow);position:relative}
+.letter:before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--niit);border-radius:6px 0 0 6px}
+.letter h2{font-size:clamp(24px,3vw,32px);margin-bottom:18px}
+.letter p{margin:0 0 14px;font-size:18px;color:#36404C}
+.letter .sig{margin-top:22px;font-family:var(--serif);font-style:italic;font-size:18px;color:var(--niit)}
+.letter .sig small{display:block;font-family:'Source Sans 3',sans-serif;font-style:normal;font-size:14px;color:var(--muted)}
+@media (max-width:640px){.letter{padding:28px 24px}}
+
+/* purpose */
+.objective{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:start}
 @media (max-width:860px){.objective{grid-template-columns:1fr}}
+.quote{font-family:var(--serif);font-size:clamp(22px,2.6vw,29px);font-weight:500;line-height:1.35;color:var(--ink)}
+.quote:before{content:"\201C";display:block;font-size:72px;line-height:.6;color:var(--niit);margin-bottom:8px}
+.quote small{display:block;font-family:'Source Sans 3',sans-serif;font-size:15px;color:var(--muted);margin-top:14px}
+.shift{display:grid;gap:10px}
+.shift div{display:grid;grid-template-columns:1fr 24px 1.1fr;align-items:center;gap:8px;font-size:16px}
+.shift .from{color:var(--muted)}
+.shift .arrow{color:var(--niit);text-align:center}
+.shift .to{font-weight:700;background:var(--blue-soft);color:var(--niit-dk);padding:8px 12px;border-radius:10px}
 
 /* personas */
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:40px}
 @media (max-width:760px){.grid2{grid-template-columns:1fr}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:var(--shadow)}
-.persona .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:24px;background:var(--blue-soft);margin-bottom:16px}
-.persona .role{color:var(--muted);font-size:15px;margin:8px 0 16px}
-.persona ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
-.persona li{padding-left:24px;position:relative;font-size:15px}
-.persona li:before{content:"→";position:absolute;left:0;color:var(--green-t);font-weight:800}
+.persona .ic{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--blue-soft);color:var(--niit);margin-bottom:16px}
+.persona .role{color:var(--muted);font-size:16px;margin:8px 0 14px}
+.verb{font-size:16px;background:var(--paper);border-radius:12px;padding:12px 14px;margin:0 0 14px;border:1px solid var(--line)}
+.verb b{display:block;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--niit);margin-bottom:4px}
+.persona ul{margin:0;padding:0 0 0 20px;display:grid;gap:6px;font-size:16px}
+.persona li::marker{color:var(--niit)}
 
-/* edge pillars + stack */
-.edge{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:44px;align-items:start}
+/* outcomes */
+.eq{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:30px}
+.eq .t{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 22px}
+.eq .t b{font-family:var(--serif);font-size:34px;font-weight:600}
+.eq .t span{display:block;font-size:14px;color:var(--muted)}
+.eq .t.tot{background:var(--niit);border-color:var(--niit)}
+.eq .t.tot b,.eq .t.tot span{color:#fff}
+.eq .op{font-size:26px;color:var(--muted)}
+.outs{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:14px}
+@media (max-width:960px){.outs{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.outs{grid-template-columns:1fr}}
+.out{border-radius:16px;padding:20px;background:#fff;border:1px solid var(--line)}
+.out .v{font-family:var(--serif);font-weight:600;font-size:21px;color:var(--niit)}
+.out p{margin:6px 0 10px;font-size:15.5px}
+.out .ev{font-size:13.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:10px}
+.out .ev b{color:var(--green)}
+.day1{background:var(--blue-soft);border-radius:24px;padding:44px;margin-top:48px;display:grid;grid-template-columns:1fr 1.4fr;gap:40px;align-items:center}
+.day1 h3{font-family:var(--serif);font-size:clamp(26px,3.2vw,36px);font-weight:600;line-height:1.2}
+.day1 h3 em{color:var(--niit);font-style:italic}
+.day1 p.s{color:var(--muted);margin:12px 0 0;font-size:16px}
+.day1 ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.day1 li{padding:12px 16px 12px 44px;border-radius:12px;background:#fff;font-size:16px;position:relative}
+.day1 li:before{content:"";position:absolute;left:16px;top:17px;width:14px;height:8px;border-left:2.5px solid var(--green);border-bottom:2.5px solid var(--green);transform:rotate(-45deg)}
+.day1 li b{color:var(--ink)}
+@media (max-width:860px){.day1{grid-template-columns:1fr;padding:28px}}
+
+/* curriculum */
+.bar{display:flex;height:58px;border-radius:12px;overflow:hidden;margin-top:36px;border:1px solid var(--line)}
+.bar a{display:flex;flex-direction:column;justify-content:center;padding:0 10px;color:var(--ink);text-decoration:none;font-weight:700;font-size:14px;min-width:0;border-right:2px solid #fff}
+.bar a:last-child{border-right:0}
+.bar a:hover{filter:brightness(.96)}
+.bar a small{font-weight:600;color:var(--muted);font-size:12px;white-space:nowrap}
+.legend{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-top:8px}
+.mods{display:grid;gap:14px;margin-top:36px}
+details.mod{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+details.mod[open]{box-shadow:var(--shadow);border-color:var(--blue-mid)}
+details.mod summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:54px 1fr auto;gap:18px;align-items:start;padding:22px 24px}
+details.mod summary::-webkit-details-marker{display:none}
+.num{width:54px;height:54px;border-radius:50%;background:var(--blue-soft);color:var(--niit);display:grid;place-items:center;font-family:var(--serif);font-weight:600;font-size:24px}
+.mod .ttl{font-weight:700;font-size:19.5px}
+.mod .why{font-size:15.5px;color:var(--muted);margin-top:4px}
+.brief{margin-top:10px;font-size:14.5px;color:#3E4853;border-left:3px solid var(--niit);padding:2px 0 2px 12px}
+.brief b{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--niit);margin-right:6px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.tag{font-size:12.5px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--cs);color:var(--c)}
+.tag.deep{--c:var(--rose);--cs:var(--rose-soft)}
+.hrs{text-align:right;white-space:nowrap;padding-top:4px}
+.hrs b{font-family:var(--serif);font-size:28px;font-weight:600}
+.hrs span{display:block;font-size:13px;color:var(--muted)}
+.hrs .open{display:inline-block;margin-top:6px;font-size:13px;font-weight:700;color:var(--niit)}
+details[open] .hrs .open{visibility:hidden}
+.mod .body{padding:0 24px 26px 96px;display:grid;grid-template-columns:1.4fr 1fr;gap:24px}
+@media (max-width:820px){details.mod summary{grid-template-columns:42px 1fr;gap:14px;padding:18px}.num{width:42px;height:42px;font-size:19px}.hrs{grid-column:2;text-align:left}.hrs span{display:inline;margin-left:8px}.mod .body{padding:0 18px 20px;grid-template-columns:1fr}}
+.sess{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.sess li{display:grid;grid-template-columns:1fr auto;gap:12px;font-size:15.5px;padding:10px 14px;border-radius:10px;background:var(--paper)}
+.sess li em{font-style:normal;font-size:13px;font-weight:700;color:var(--niit);white-space:nowrap}
+.box{border-radius:12px;padding:14px 16px;margin-bottom:12px;font-size:15.5px;border:1px solid var(--line)}
+.box p{margin:0}
+.box.out2{background:var(--green-soft);border-color:transparent}
+.box.out2 p{color:#0A5C33;font-weight:700}
+.t-loop{--c:var(--amber);--cs:var(--amber-soft)}
+.t-harness{--c:var(--violet);--cs:var(--violet-soft)}
+.t-telemetry{--c:var(--niit);--cs:var(--blue-soft)}
+.t-prism{--c:var(--green);--cs:var(--green-soft)}
+
+/* deep dive */
+.blocks{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:36px}
+@media (max-width:960px){.blocks{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.blocks{grid-template-columns:1fr}}
+.blk{border-radius:16px;padding:22px;background:#fff;border:1px solid var(--line)}
+.blk .k{display:inline-block;font-size:13px;font-weight:700;color:var(--rose);background:var(--rose-soft);border-radius:999px;padding:3px 10px}
+.blk b{display:block;font-family:var(--serif);font-weight:600;font-size:19px;margin:12px 0 8px}
+.blk p{margin:0;font-size:14.5px;color:var(--muted)}
+.proof{margin-top:20px;border-radius:16px;padding:20px 24px;background:#fff;border:1.5px dashed var(--rose);font-size:16.5px}
+
+/* delivery */
+.ratio{display:flex;height:14px;border-radius:999px;overflow:hidden;margin:26px 0 8px}
+.ratio i:first-child{flex:3;background:var(--blue-mid)}
+.ratio i:last-child{flex:7;background:var(--niit)}
+.rlab{display:flex;justify-content:space-between;font-size:15px;font-weight:700;gap:12px}
+.loop4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+@media (max-width:760px){.loop4{grid-template-columns:1fr 1fr}}
+.step{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.step .n{font-family:var(--serif);font-size:30px;color:var(--blue-mid);font-weight:600;line-height:1}
+.step b{display:block;font-size:18px;margin:6px 0 4px}
+.step p{margin:0;font-size:15px;color:var(--muted)}
+.env{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.env span{font-size:14.5px;font-weight:600;padding:8px 14px;border-radius:999px;background:#fff;border:1px solid var(--line)}
+.weeks{display:grid;grid-template-columns:repeat(7,1fr);gap:10px}
+@media (max-width:900px){.weeks{grid-template-columns:repeat(2,1fr)}}
+.wk{border:1px solid var(--line);background:#fff;border-radius:14px;padding:14px}
+.wk .w{font-size:13px;font-weight:700;color:var(--muted)}
+.wk .h{font-family:var(--serif);font-weight:600;font-size:21px;margin:2px 0 8px}
+.wk .it{font-size:13.5px;line-height:1.45;margin:5px 0;padding-left:10px;border-left:3px solid var(--niit)}
+.wk .it.c{border-left-color:var(--green);color:var(--muted)}
+.wk.p{background:var(--green-soft);border-color:transparent}
+
+/* consulting */
+.clinics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px}
+@media (max-width:960px){.clinics{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.clinics{grid-template-columns:1fr}}
+.clinic{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}
+.clinic .top{display:flex;justify-content:space-between;font-size:13.5px;color:var(--muted)}
+.clinic .top b{color:#fff;background:var(--green);border-radius:6px;padding:0 7px}
+.clinic h4{margin:10px 0 6px;font-size:17px}
+.clinic p{margin:0;font-size:14.5px;color:var(--muted)}
+
+/* project */
+.proj{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:36px}
+@media (max-width:860px){.proj{grid-template-columns:1fr}}
+.chips2{display:flex;flex-wrap:wrap;gap:8px}
+.chips2 span{font-size:15px;font-weight:600;padding:7px 13px;border-radius:999px;background:var(--blue-soft);color:var(--niit-dk)}
+.dlv{counter-reset:d;list-style:none;margin:0;padding:0;display:grid;gap:9px}
+.dlv li{counter-increment:d;display:flex;gap:12px;align-items:center;font-size:16px;font-weight:600}
+.dlv li:before{content:counter(d);width:28px;height:28px;flex:none;border-radius:50%;display:grid;place-items:center;background:var(--niit);color:#fff;font-size:14px;font-weight:700}
+.gates{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+@media (max-width:860px){.gates{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.gates{grid-template-columns:1fr}}
+.gate{border-radius:14px;padding:16px 18px;background:#fff;border:1px solid var(--line);border-top:3px solid var(--niit)}
+.gate .g{font-size:12.5px;font-weight:700;color:var(--niit);letter-spacing:.05em}
+.gate b{display:block;margin:4px 0;font-size:17px}
+.gate span{font-size:14.5px;color:var(--muted)}
+
+/* edge */
+.addon{display:inline-block;font-size:13px;font-weight:700;background:var(--green-soft);color:var(--green);padding:5px 12px;border-radius:999px;margin-bottom:12px}
+.edge{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:40px;align-items:start}
 @media (max-width:960px){.edge{grid-template-columns:1fr}}
 .pillars{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media (max-width:560px){.pillars{grid-template-columns:1fr}}
-.pillar{border-radius:16px;padding:20px;border:1px solid var(--line);background:var(--card);position:relative;overflow:hidden}
-.pillar:before{content:"";position:absolute;left:0;top:0;right:0;height:4px;background:var(--c)}
-.pillar .nm{font-weight:800;font-size:17px}
-.pillar .ln{font-size:14px;color:var(--c);font-weight:700;margin:2px 0 10px}
-.pillar p{margin:0 0 12px;font-size:14px;color:var(--muted)}
-.pillar .wh{font:500 11px/1.5 'JetBrains Mono',monospace;color:var(--muted);letter-spacing:.02em}
-.t-loop{--c:var(--amber);--cs:var(--amber-soft)}
-.t-harness{--c:var(--violet);--cs:var(--violet-soft)}
-.t-telemetry{--c:var(--blue);--cs:var(--blue-soft)}
-.t-prism{--c:var(--green-t);--cs:var(--green-soft)}
-.stack{background:var(--navy);border-radius:20px;padding:22px;color:#fff;display:grid;grid-template-columns:1fr 46px 46px;gap:10px}
+.pillar{border-radius:16px;padding:20px;border:1px solid var(--line);background:#fff;border-top:4px solid var(--c)}
+.pillar .nm{font-family:var(--serif);font-weight:600;font-size:20px}
+.pillar .ln{font-size:15px;color:var(--c);font-weight:700;margin:2px 0 10px}
+.pillar p{margin:0 0 12px;font-size:15px;color:var(--muted)}
+.pillar .wh{font-size:13px;color:var(--muted);border-top:1px dashed var(--line);padding-top:10px}
+.stack{background:var(--blue-soft);border-radius:20px;padding:20px;display:grid;grid-template-columns:1fr 44px 44px;gap:10px}
 .stack .layers{display:grid;gap:8px}
-.layer{border-radius:12px;padding:12px 14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}
-.layer b{display:block;font-size:14px}
-.layer span{font-size:12px;color:#9FB0C4}
-.layer.h{background:rgba(169,150,255,.14);border-color:rgba(169,150,255,.45)}
+.layer{border-radius:12px;padding:12px 14px;background:#fff;border:1px solid var(--blue-mid)}
+.layer b{display:block;font-size:15px}
+.layer span{font-size:13.5px;color:var(--muted)}
+.layer.h{border:1.5px solid var(--violet)}
 .layer.h .chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
-.layer.h .chips i{font-style:normal;font-size:11px;padding:3px 8px;border-radius:999px;background:rgba(255,255,255,.08)}
-.layer.h .chips i.loop{background:rgba(240,180,90,.25);color:#FFD08A}
-.rail{writing-mode:vertical-rl;transform:rotate(180deg);border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;letter-spacing:.06em;text-align:center}
-.rail.p{background:linear-gradient(180deg,rgba(2,245,118,.25),rgba(2,245,118,.08));border:1px solid rgba(2,245,118,.5);color:var(--green)}
-.rail.e{background:rgba(90,169,240,.15);border:1px solid rgba(90,169,240,.45);color:#9CCBF5}
-.stack-cap{font-size:13px;color:var(--muted);margin-top:12px}
+.layer.h .chips i{font-style:normal;font-size:12.5px;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--violet-soft);color:var(--violet)}
+.layer.h .chips i.loop{background:var(--amber-soft);color:var(--amber)}
+.rail{writing-mode:vertical-rl;transform:rotate(180deg);border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13.5px;text-align:center}
+.rail.p{background:var(--green-soft);border:1.5px solid var(--green);color:var(--green)}
+.rail.e{background:#fff;border:1.5px solid var(--niit);color:var(--niit)}
+.stack-cap{font-size:14.5px;color:var(--muted);margin-top:12px}
 
-/* journey */
-.bar{display:flex;height:64px;border-radius:14px;overflow:hidden;margin-top:40px;box-shadow:var(--shadow)}
-.bar a{display:flex;flex-direction:column;justify-content:center;padding:0 10px;color:#fff;text-decoration:none;font-weight:800;font-size:13px;min-width:0;border-right:2px solid var(--bg);transition:filter .15s}
-.bar a:last-child{border-right:0}
-.bar a:hover{filter:brightness(1.15)}
-.bar a small{font-weight:600;opacity:.8;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.legend{display:flex;justify-content:space-between;font:500 12px 'JetBrains Mono',monospace;color:var(--muted);margin-top:10px}
-.weeks{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:36px}
-@media (max-width:900px){.weeks{grid-template-columns:repeat(2,1fr)}}
-.wk{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:14px}
-.wk .w{font:500 11px 'JetBrains Mono',monospace;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
-.wk .h{font-weight:800;font-size:20px;margin:2px 0 8px}
-.wk .it{font-size:13px;line-height:1.45;margin:4px 0;padding-left:10px;border-left:3px solid var(--blue)}
-.wk .it.c{border-left-color:var(--green-t);color:var(--muted)}
-.wk.p{background:var(--green-soft);border-color:transparent}
-
-/* modules */
-.mods{display:grid;gap:14px;margin-top:40px}
-details.mod{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
-details.mod[open]{border-color:color-mix(in srgb,var(--blue) 40%,var(--line))}
-details.mod summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:56px 1fr auto;gap:18px;align-items:center;padding:20px 24px}
-details.mod summary::-webkit-details-marker{display:none}
-.num{width:56px;height:56px;border-radius:14px;background:var(--navy);color:var(--green);display:grid;place-items:center;font-weight:800;font-size:22px}
-.mod .ttl{font-weight:800;font-size:18px;letter-spacing:-.01em}
-.mod .why{font-size:14px;color:var(--muted);margin-top:4px}
-.mod .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
-.tag{font:500 11px/1 'JetBrains Mono',monospace;padding:5px 8px;border-radius:999px;background:var(--cs);color:var(--c)}
-.tag.deep{--c:var(--rose);--cs:var(--rose-soft)}
-.hrs{text-align:right;white-space:nowrap}
-.hrs b{font-size:26px;font-weight:800;letter-spacing:-.02em}
-.hrs span{display:block;font-size:12px;color:var(--muted)}
-.hrs .chev{display:inline-block;transition:transform .2s;color:var(--muted);margin-left:6px}
-details[open] .chev{transform:rotate(180deg)}
-.mod .body{padding:0 24px 24px 98px;display:grid;grid-template-columns:1.4fr 1fr;gap:24px}
-@media (max-width:820px){details.mod summary{grid-template-columns:44px 1fr;gap:14px;padding:18px}.num{width:44px;height:44px;font-size:18px}.hrs{grid-column:2;text-align:left}.hrs span{display:inline;margin-left:6px}.mod .body{padding:0 18px 20px;grid-template-columns:1fr}}
-.lbl{font:500 11px 'JetBrains Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
-.sess{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.sess li{display:grid;grid-template-columns:1fr auto;gap:12px;font-size:14.5px;padding:10px 12px;border-radius:10px;background:var(--surface)}
-.sess li em{font-style:normal;font:500 12px 'JetBrains Mono',monospace;color:var(--blue);white-space:nowrap}
-.sess li strong{font-weight:700}
-.box{border-radius:12px;padding:14px 16px;margin-bottom:12px;font-size:14.5px}
-.box.lab{background:var(--blue-soft)}
-.box.art{background:var(--violet-soft)}
-.box.out{background:var(--green-soft)}
-.box .lbl{margin-bottom:6px}
-.box.out p{color:var(--green-t);font-weight:700;margin:0}
-.box p{margin:0}
-
-/* delivery */
-.ratio{display:flex;height:16px;border-radius:999px;overflow:hidden;margin:24px 0 8px}
-.ratio i:first-child{flex:3;background:var(--blue)}
-.ratio i:last-child{flex:7;background:var(--green)}
-.rlab{display:flex;justify-content:space-between;font-size:14px;font-weight:700}
-.loop4{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:32px}
-@media (max-width:760px){.loop4{grid-template-columns:1fr 1fr}}
-.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;position:relative}
-.step .n{font:500 12px 'JetBrains Mono',monospace;color:var(--green-t)}
-.step b{display:block;font-size:17px;margin:4px 0}
-.step p{margin:0;font-size:14px;color:var(--muted)}
-.env{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
-.env span{font-size:13px;font-weight:600;padding:8px 12px;border-radius:10px;background:var(--card);border:1px solid var(--line)}
-
-/* consulting */
-.clinics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
-@media (max-width:960px){.clinics{grid-template-columns:1fr 1fr}}
-@media (max-width:520px){.clinics{grid-template-columns:1fr}}
-.clinic{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
-.clinic .top{display:flex;justify-content:space-between;font:500 12px 'JetBrains Mono',monospace;color:var(--muted)}
-.clinic .top b{color:var(--green-t)}
-.clinic h4{margin:10px 0 6px;font-size:16px}
-.clinic p{margin:0;font-size:13.5px;color:var(--muted)}
-
-/* project */
-.proj{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:40px}
-@media (max-width:860px){.proj{grid-template-columns:1fr}}
-.chips2{display:flex;flex-wrap:wrap;gap:8px}
-.chips2 span{font-size:14px;font-weight:600;padding:8px 12px;border-radius:10px;background:var(--blue-soft);color:var(--blue)}
-.dlv{counter-reset:d;list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.dlv li{counter-increment:d;display:flex;gap:12px;align-items:center;font-size:15px;font-weight:600}
-.dlv li:before{content:counter(d);width:28px;height:28px;flex:none;border-radius:8px;display:grid;place-items:center;background:var(--navy);color:var(--green);font-size:13px;font-weight:800}
-.gates{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}
-@media (max-width:860px){.gates{grid-template-columns:1fr 1fr}}
-@media (max-width:520px){.gates{grid-template-columns:1fr}}
-.gate{border-radius:14px;padding:16px;background:var(--navy);color:#fff}
-.gate .g{font:500 11px 'JetBrains Mono',monospace;color:var(--green);letter-spacing:.1em}
-.gate b{display:block;margin:6px 0 4px}
-.gate span{font-size:13px;color:#9FB0C4}
-
-/* outcomes */
-.outs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
-@media (max-width:960px){.outs{grid-template-columns:1fr 1fr}}
-@media (max-width:480px){.outs{grid-template-columns:1fr}}
-.out{border-radius:16px;padding:20px;background:var(--card);border:1px solid var(--line)}
-.out .v{font-weight:800;font-size:20px;color:var(--blue)}
-.out p{margin:6px 0 10px;font-size:14px}
-.out .ev{font-size:12.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:10px}
-.out .ev b{color:var(--green-t)}
-
-.day1{background:var(--navy);color:#fff;border-radius:24px;padding:48px;margin-top:56px;display:grid;grid-template-columns:1fr 1.3fr;gap:40px;align-items:center}
-.day1 h3{font-size:clamp(26px,3.4vw,36px);font-weight:800}
-.day1 h3 em{font-style:normal;color:var(--green)}
-.day1 ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
-.day1 li{padding:12px 16px;border-radius:12px;background:rgba(255,255,255,.06);font-size:15px}
-.day1 li b{color:var(--green)}
-@media (max-width:860px){.day1{grid-template-columns:1fr;padding:28px}}
-footer{padding:40px 0;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
-footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-</style>
-<style>
-.brief{margin-top:10px;font-size:13px;color:var(--muted);background:var(--surface);border-radius:10px;padding:8px 12px}
-.brief b{font:500 10.5px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin-right:6px}
-.verb{font-size:14px;background:var(--blue-soft);border-radius:10px;padding:10px 12px;margin:0 0 14px}
-.verb b{display:block;font:500 10.5px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin-bottom:4px}
-.eq{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:32px}
-.eq .t{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px;box-shadow:var(--shadow)}
-.eq .t b{font-size:34px;font-weight:800;letter-spacing:-.03em}
-.eq .t span{display:block;font-size:13px;color:var(--muted)}
-.eq .t.tot{background:var(--navy);border-color:transparent}
-.eq .t.tot b{color:var(--green)}
-.eq .t.tot span{color:#9FB0C4}
-.eq .op{font-size:28px;font-weight:800;color:var(--muted)}
-.blocks{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px}
-@media (max-width:960px){.blocks{grid-template-columns:1fr 1fr}}
-@media (max-width:520px){.blocks{grid-template-columns:1fr}}
-.blk{border-radius:16px;padding:20px;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--rose)}
-.blk .k{font:500 11px 'JetBrains Mono',monospace;color:var(--rose);letter-spacing:.1em}
-.blk b{display:block;font-size:17px;margin:6px 0 8px}
-.blk p{margin:0;font-size:13.5px;color:var(--muted)}
-.proof{margin-top:20px;border-radius:16px;padding:20px 24px;background:var(--rose-soft);display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center}
-.proof .ic{font-size:28px}
-.proof p{margin:0;font-size:15px}
-.addon{display:inline-block;font:500 11px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;background:var(--green);color:#06301A;padding:5px 10px;border-radius:999px;margin-bottom:14px}
-table.align{width:100%;border-collapse:collapse;margin-top:32px;font-size:14px;background:var(--card);border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
-table.align th{text-align:left;font:500 11px 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);background:var(--surface);padding:12px 16px}
+/* alignment */
+table.align{width:100%;border-collapse:collapse;margin-top:30px;font-size:15.5px;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+table.align th{text-align:left;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);background:var(--paper);padding:12px 16px}
 table.align td{padding:12px 16px;border-top:1px solid var(--line);vertical-align:top}
-table.align td:first-child{font-weight:700;width:30%}
-table.align td:last-child{white-space:nowrap;color:var(--green-t);font-weight:800}
+table.align td:first-child{font-weight:700;width:32%}
+table.align td:last-child{white-space:nowrap;color:var(--niit);font-weight:700}
 @media (max-width:700px){table.align,table.align tbody,table.align tr,table.align td{display:block;width:100%!important}table.align thead{display:none}table.align tr{border-top:1px solid var(--line);padding:8px 0}table.align td{border:0;padding:4px 16px;white-space:normal!important}}
+
+footer{padding:36px 0;border-top:1px solid var(--line);background:var(--paper)}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:14px}
+footer .logo{height:22px}
 </style>
 </head>
 <body>
 <nav class="top"><div class="wrap">
-  <a class="brand" href="#top">NIIT <b>Enterprise</b></a>
+  <a class="brandline" href="#top"><img class="logo" src="data:image/png;base64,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" alt="NIIT"><span>Enterprise Learning</span></a>
   <div class="links">
-    <a href="#architecture">Outcomes</a><a href="#modules">Curriculum</a><a href="#deepdive">RAG Deep Dive</a>
-    <a href="#delivery">Delivery</a><a href="#consulting">Consulting</a><a href="#project">Project</a><a href="#edge">Production Edge</a><a href="#alignment">Brief Alignment</a>
+    <a href="#architecture">Outcomes</a><a href="#modules">Curriculum</a><a href="#deepdive">RAG deep dive</a>
+    <a href="#delivery">Delivery</a><a href="#consulting">Consulting</a><a href="#project">Project</a><a href="#edge">Production edge</a><a href="#alignment">Brief alignment</a>
   </div>
 </div></nav>
 
-<header class="hero" id="top"><div class="wrap">
-  <span class="pill"><i></i>Mastery · Generative AI Learning Program</span>
-  <h1>From building GenAI apps to <em>running enterprise GenAI in production.</em></h1>
-  <p class="sub">The GenAI Mastery Program for the Central AI team and senior technology role holders who will design, govern and evolve enterprise GenAI capabilities. Graduates are ready for production projects from day one.</p>
-  <p class="client">Curriculum framework &amp; persona mapping for <b>Crisil</b> · Designed by NIIT Enterprise</p>
-  <div class="stats">
-    <div class="stat"><div class="v">40<small> hrs</small></div><div class="k">Formal mastery learning</div></div>
-    <div class="stat"><div class="v">16<small> hrs</small></div><div class="k">Embedded expert consulting</div></div>
-    <div class="stat g"><div class="v">56<small> hrs</small></div><div class="k">Total structured engagement</div></div>
-    <div class="stat"><div class="v">9<small> + 1</small></div><div class="k">Modules + applied mastery project</div></div>
+<header class="hero" id="top"><div class="wrap hero-grid">
+  <div>
+    <span class="kicker">Mastery · Generative AI Learning Program</span>
+    <h1>From building GenAI apps to running enterprise GenAI <span class="uline">in production.<svg viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 8 C 40 2, 80 11, 120 5 S 180 3, 198 7" fill="none" stroke="#0B8A4B" stroke-width="3.2" stroke-linecap="round"/></svg></span></h1>
+    <p class="sub">A mastery program for Crisil's Central AI team and senior technology role holders, the people who will design, govern and evolve GenAI across the enterprise. It is built so graduates can step onto production projects on day one.</p>
+    <div class="for"><i></i>Prepared for <b>Crisil</b> by NIIT</div>
   </div>
-  <div class="ribbon"><span>Multimodal RAG + GraphRAG (8 hrs)</span><span>Agentic &amp; Multi-Agent (6 hrs)</span><span>Loop Engineering</span><span>Harness Engineering</span><span>Agent Telemetry via Agent Prism</span></div>
+  <aside class="glance">
+    <h3>At a glance</h3>
+    <div class="row"><span>Formal mastery learning</span><b>40 hrs</b></div>
+    <div class="row"><span>Embedded expert consulting</span><b>16 hrs</b></div>
+    <div class="row tot"><span>Total structured engagement</span><b>56 hrs</b></div>
+    <div class="row"><span>Modules + applied project</span><b>9 + 1</b></div>
+    <div class="note">Heaviest weight: Multimodal RAG &amp; GraphRAG (8 hrs), then Agentic &amp; Multi-Agent Systems (6 hrs).</div>
+  </aside>
 </div></header>
 
-<section id="purpose"><div class="wrap objective">
-  <div>
-    <div class="eyebrow">1 · Program purpose</div>
-    <div class="quote">Architect, validate, standardize and scale production-grade enterprise GenAI capabilities, not simply build individual applications.<small>Mastery objective, as stated by Crisil</small></div>
-    <p style="color:var(--muted);margin:24px 0 0;font-size:15px">The program moves beyond use-case implementation toward enterprise architecture, reusable capabilities, advanced knowledge systems, governed agentic systems, evaluation, production engineering and technical stewardship.</p>
-  </div>
-  <div class="shift">
-    <div><span class="from">Use-case implementation</span><span class="arrow">→</span><span class="to">Enterprise architecture</span></div>
-    <div><span class="from">Individual applications</span><span class="arrow">→</span><span class="to">Reusable capabilities</span></div>
-    <div><span class="from">Basic retrieval</span><span class="arrow">→</span><span class="to">Advanced knowledge systems</span></div>
-    <div><span class="from">Ungoverned agents</span><span class="arrow">→</span><span class="to">Governed agentic systems</span></div>
-    <div><span class="from">"It looks right"</span><span class="arrow">→</span><span class="to">Evaluation &amp; production engineering</span></div>
-    <div><span class="from">Project delivery</span><span class="arrow">→</span><span class="to">Technical stewardship</span></div>
+<section><div class="wrap">
+  <div class="letter">
+    <h2>Why we designed it this way</h2>
+    <p>Most GenAI programs teach people to build a demo. Your brief asks for something harder: people who can architect, validate and scale capabilities that many teams will depend on. So we kept your structure and hours exactly as written, and spent our design effort on making each hour count.</p>
+    <p>Every module ends with something participants have built and measured, not just something they have heard. The labs share one realistic anchor case from financial research, so the work builds up over the weeks instead of restarting each time.</p>
+    <p>We also added the four disciplines we see separating production teams from prototype teams: Loop Engineering, Harness Engineering, Agent Telemetry, and hands-on observability with Agent Prism. They sit inside your 40 hours, not on top of them.</p>
+    <div class="sig">The NIIT program design team<small>Enterprise Learning, NIIT</small></div>
   </div>
 </div></section>
 
-<section class="alt" id="personas"><div class="wrap">
-  <div class="eyebrow">2 · Target advanced learning personas</div>
+<section class="alt" id="purpose"><div class="wrap">
+  <div class="eyebrow"><span class="n">1</span>Program purpose</div>
+  <div class="objective">
+    <div>
+      <div class="quote">Architect, validate, standardize and scale production-grade enterprise GenAI capabilities, not simply build individual applications.<small>Mastery objective, as stated by Crisil</small></div>
+      <p style="color:var(--muted);margin:24px 0 0;font-size:16.5px">The program moves beyond use-case implementation toward enterprise architecture, reusable capabilities, advanced knowledge systems, governed agentic systems, evaluation, production engineering and technical stewardship.</p>
+    </div>
+    <div class="shift">
+      <div><span class="from">Use-case implementation</span><span class="arrow">→</span><span class="to">Enterprise architecture</span></div>
+      <div><span class="from">Individual applications</span><span class="arrow">→</span><span class="to">Reusable capabilities</span></div>
+      <div><span class="from">Basic retrieval</span><span class="arrow">→</span><span class="to">Advanced knowledge systems</span></div>
+      <div><span class="from">Ungoverned agents</span><span class="arrow">→</span><span class="to">Governed agentic systems</span></div>
+      <div><span class="from">"It looks right"</span><span class="arrow">→</span><span class="to">Evaluation &amp; production engineering</span></div>
+      <div><span class="from">Project delivery</span><span class="arrow">→</span><span class="to">Technical stewardship</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="personas"><div class="wrap">
+  <div class="eyebrow"><span class="n">2</span>Target advanced learning personas</div>
   <h2>Two advanced personas, one production standard.</h2>
   <div class="grid2">
     <div class="card persona">
-      <div class="ic">⚙️</div><h3>Senior AI Engineers</h3>
+      <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 9l-4 3 4 3M16 9l4 3-4 3M13.5 6l-3 12"/></svg></div>
+      <h3>Senior AI Engineers</h3>
       <p class="role"><b>Typical roles:</b> Central AI engineering, involved in designing, developing and implementing the Agentic AI solutions.</p>
       <div class="verb"><b>Expected capability</b>Build, integrate, deploy, evaluate, secure and operate enterprise GenAI applications and platforms.</div>
       <ul><li>Hands-on path through every lab: knowledge services, agent harnesses, MCP tool layers</li><li>Operate what they build with telemetry and cost control in Agent Prism</li></ul>
     </div>
     <div class="card persona">
-      <div class="ic">🏛️</div><h3>Agentic AI Solutions Architects</h3>
+      <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="8.5" y="14" width="7" height="7" rx="1.5"/><path d="M6.5 10v2h11v-2M12 12v2"/></svg></div>
+      <h3>Agentic AI Solutions Architects</h3>
       <p class="role"><b>Typical roles:</b> Architecting the design patterns of production-grade solutions.</p>
       <div class="verb"><b>Expected capability</b>Identify design workflows and solutions, define requirements / evaluation criteria, and govern implementation.</div>
       <ul><li>Lead ADRs, trade-off analysis and architecture reviews in every module</li><li>Own the evaluation criteria and production-readiness gates</li></ul>
@@ -327,8 +337,8 @@ table.align td:last-child{white-space:nowrap;color:var(--green-t);font-weight:80
   </div>
 </div></section>
 
-<section id="architecture"><div class="wrap">
-  <div class="eyebrow">3 · Program architecture &amp; expected outcomes</div>
+<section class="alt" id="architecture"><div class="wrap">
+  <div class="eyebrow"><span class="n">3</span>Program architecture &amp; expected outcomes</div>
   <h2>Formal mastery learning, with expert consulting built in.</h2>
   <p class="lead">Consulting hours are spread across the learning journey and used for architecture reviews, implementation problem-solving and production-readiness guidance, not additional lectures.</p>
   <div class="eq">
@@ -337,91 +347,90 @@ table.align td:last-child{white-space:nowrap;color:var(--green-t);font-weight:80
     <div class="t tot"><b>56 hrs</b><span>Total structured engagement</span></div>
   </div>
   <div class="lbl" style="margin-top:44px">Expected mastery outcomes</div>
-  <div class="outs" id="outs" style="margin-top:12px"></div>
+  <div class="outs" id="outs"></div>
   <div class="day1">
-    <h3>Production-ready on <em>day one.</em></h3>
+    <div><h3>Ready for production on <em>day one.</em></h3><p class="s">What a graduate can do the week after the program ends.</p></div>
     <ul>
-      <li><b>Can design</b> an enterprise RAG / GraphRAG + agent reference architecture and defend it</li>
-      <li><b>Can build</b> a budgeted, recoverable agent harness with an MCP tool layer</li>
-      <li><b>Can prove</b> quality with golden sets, calibrated judges and CI gates</li>
-      <li><b>Can operate</b> agents with telemetry, SLOs and cost control in Agent Prism</li>
-      <li><b>Can govern</b> autonomy through threat models and certification gates</li>
+      <li><b>Design</b> an enterprise RAG / GraphRAG and agent reference architecture, and defend it</li>
+      <li><b>Build</b> a budgeted, recoverable agent harness with an MCP tool layer</li>
+      <li><b>Prove</b> quality with golden sets, calibrated judges and CI gates</li>
+      <li><b>Operate</b> agents with telemetry, SLOs and cost control in Agent Prism</li>
+      <li><b>Govern</b> autonomy through threat models and certification gates</li>
     </ul>
   </div>
 </div></section>
 
-<section class="alt" id="modules"><div class="wrap">
-  <div class="eyebrow">4 · Mastery curriculum · 40-hour module overview</div>
+<section id="modules"><div class="wrap">
+  <div class="eyebrow"><span class="n">4</span>Mastery curriculum · 40-hour module overview</div>
   <h2>What is taught, what is built, what you can do after.</h2>
-  <p class="lead">Hours and module scope follow Crisil's curriculum exactly, at the stated depth and with the stated hands-on intent. Each card shows Crisil's key learning content, then how NIIT teaches it. Labs share one anchor case, the <b>Credit Intelligence Fabric</b>, built on public annual reports, rating rationales and regulatory filings.</p>
+  <p class="lead">Module scope and hours follow Crisil's curriculum exactly, at the stated depth and hands-on intent. Each card shows Crisil's key learning content first, then how we teach it. Labs share one anchor case, the <b>Credit Intelligence Fabric</b>, built on public annual reports, rating rationales and regulatory filings.</p>
   <div class="bar" id="bar"></div>
   <div class="legend"><span>0 h</span><span>20 h</span><span>40 h</span></div>
   <div class="mods" id="mods"></div>
 </div></section>
 
-<section id="deepdive"><div class="wrap">
-  <div class="eyebrow">5 · Strategic deep dive · 8 hrs</div>
+<section class="alt" id="deepdive"><div class="wrap">
+  <div class="eyebrow"><span class="n">5</span>Strategic deep dive · 8 hrs</div>
   <h2>Enterprise Multimodal RAG, GraphRAG &amp; Knowledge Architecture</h2>
   <p class="lead">This is the largest single module, delivered at architecture and implementation depth. Participants leave able to design and implement an enterprise retrieval and knowledge architecture, not merely explain GraphRAG conceptually.</p>
   <div class="blocks" id="blocks"></div>
-  <div class="proof"><div class="ic">🎯</div><p><b>Implementation proof:</b> every participant ships a working retrieval and knowledge-graph service on the anchor case, and shows with a scored eval set where GraphRAG beats vector-only retrieval, with span-level citations on every answer.</p></div>
+  <div class="proof"><b>How we prove it:</b> every participant ships a working retrieval and knowledge-graph service on the anchor case, and shows with a scored eval set where GraphRAG beats vector-only retrieval, with span-level citations on every answer.</div>
 </div></section>
 
-<section class="alt" id="delivery"><div class="wrap">
-  <div class="eyebrow">6 · Delivery &amp; execution model</div>
+<section id="delivery"><div class="wrap">
+  <div class="eyebrow"><span class="n">6</span>Delivery &amp; execution model</div>
   <h2>Less classroom. More architecture, experiments and peer review.</h2>
   <p class="lead">As Crisil requires, Mastery has substantially more architecture work, experimentation, measurement and peer review than the Advanced curriculum.</p>
   <div class="ratio"><i></i><i></i></div>
-  <div class="rlab"><span style="color:var(--blue)">30% concept &amp; patterns</span><span style="color:var(--green-t)">70% architecture · build · measure · review</span></div>
+  <div class="rlab"><span style="color:var(--muted)">30% concepts &amp; patterns</span><span style="color:var(--niit)">70% architecture · build · measure · review</span></div>
   <div class="loop4">
-    <div class="step"><div class="n">01</div><b>Brief</b><p>Architecture pattern, trade-offs and production failure stories. No slide marathons.</p></div>
-    <div class="step"><div class="n">02</div><b>Build</b><p>Hands-on experimentation on the anchor case in team repos with real tooling.</p></div>
+    <div class="step"><div class="n">01</div><b>Brief</b><p>An architecture pattern, its trade-offs and a real production failure story.</p></div>
+    <div class="step"><div class="n">02</div><b>Build</b><p>Hands-on experimentation on the anchor case, in team repos with real tooling.</p></div>
     <div class="step"><div class="n">03</div><b>Measure</b><p>Evals, traces and cost in Agent Prism. Numbers, not opinions.</p></div>
-    <div class="step"><div class="n">04</div><b>Review</b><p>Peer and expert design review against readiness gates.</p></div>
+    <div class="step"><div class="n">04</div><b>Review</b><p>Peer and expert design review against the readiness gates.</p></div>
   </div>
   <div class="env">
-    <span>☁️ Cloud lab per participant</span><span>🔀 Model gateway: frontier + open models</span><span>🧭 Vector store + Neo4j graph</span><span>📡 Agent Prism workspace</span><span>🧪 Eval harness + CI in GitHub</span><span>👥 Teams of 4 · cohort ≤ 20</span>
+    <span>Cloud lab per participant</span><span>Model gateway: frontier + open models</span><span>Vector store + Neo4j graph</span><span>Agent Prism workspace</span><span>Eval harness + CI in GitHub</span><span>Teams of 4 · cohort of up to 20</span>
   </div>
-  <div class="lbl" style="margin-top:40px">Proposed 7-week schedule (to be finalised with Crisil)</div>
-  <div class="weeks" id="weeks" style="margin-top:12px"></div>
+  <div class="lbl" style="margin-top:44px">Proposed 7-week schedule (to be finalised with Crisil)</div>
+  <div class="weeks" id="weeks"></div>
 </div></section>
 
-<section id="consulting"><div class="wrap">
-  <div class="eyebrow">7 · Embedded expert consulting · 16 hrs</div>
+<section class="alt" id="consulting"><div class="wrap">
+  <div class="eyebrow"><span class="n">7</span>Embedded expert consulting · 16 hrs</div>
   <h2>Eight 2-hour clinics on real architecture challenges.</h2>
   <p class="lead">Consulting is applied to actual or representative Crisil architecture and engineering challenges. Each clinic is aligned to the module it follows.</p>
   <div class="clinics" id="clinics"></div>
 </div></section>
 
-<section class="alt" id="project"><div class="wrap">
-  <div class="eyebrow">8 · Applied mastery project</div>
+<section id="project"><div class="wrap">
+  <div class="eyebrow"><span class="n">8</span>Applied mastery project</div>
   <h2>Ship a reusable enterprise capability, not a chatbot.</h2>
   <p class="lead">The applied output should be reusable by multiple delivery teams, or set a reference pattern for enterprise adoption.</p>
   <div class="proj">
     <div class="card"><div class="lbl">Suitable project themes</div><div class="chips2">
       <span>Multimodal RAG / GraphRAG capability</span><span>Governed agent runtime</span><span>Multi-agent orchestration</span><span>Enterprise evaluation framework</span><span>Model gateway / routing</span><span>AI observability</span><span>Reusable tool / MCP capability layer</span></div>
       <div class="lbl" style="margin-top:24px">Review standard</div>
-      <p style="margin:0;font-size:15px">Participants must explain architectural alternatives, trade-offs, evidence, failure modes and the path from PoC to production adoption.</p>
+      <p style="margin:0;font-size:16px">Participants must explain architectural alternatives, trade-offs, evidence, failure modes and the path from PoC to production adoption.</p>
     </div>
     <div class="card"><div class="lbl">Minimum deliverables</div><ol class="dlv">
       <li>Architecture</li><li>Working PoC</li><li>Evaluation</li><li>Security / governance</li><li>Performance / cost assessment</li><li>Reusability model</li><li>Production roadmap</li></ol></div>
   </div>
-  <div class="lbl" style="margin-top:36px">NIIT addition · production-readiness gates assessed at the C8 board</div>
+  <div class="lbl" style="margin-top:40px">NIIT addition · production-readiness gates, assessed at the final review board (C8)</div>
   <div class="gates">
     <div class="gate"><div class="g">GATE 1</div><b>Quality</b><span>Eval score above the agreed threshold; regression suite green in CI</span></div>
     <div class="gate"><div class="g">GATE 2</div><b>Certified</b><span>Agent certified for production in Agent Prism at its tool-risk tier</span></div>
-    <div class="gate"><div class="g">GATE 3</div><b>Secure</b><span>Threat model, red-team findings closed, least-privilege tools</span></div>
-    <div class="gate"><div class="g">GATE 4</div><b>Observable</b><span>Full traces, SLOs defined, Control Score in Stable or Strong band</span></div>
+    <div class="gate"><div class="g">GATE 3</div><b>Secure</b><span>Threat model done, red-team findings closed, least-privilege tools</span></div>
+    <div class="gate"><div class="g">GATE 4</div><b>Observable</b><span>Full traces, SLOs defined, Control Score in the Stable or Strong band</span></div>
     <div class="gate"><div class="g">GATE 5</div><b>Economic</b><span>Cost per task known, budgets enforced, no open cost leaks</span></div>
     <div class="gate"><div class="g">GATE 6</div><b>Operable</b><span>Runbook, kill switch, rollback and ownership defined</span></div>
   </div>
 </div></section>
 
-<section id="edge"><div class="wrap">
+<section class="alt" id="edge"><div class="wrap">
   <span class="addon">NIIT value-add</span>
-  <div class="eyebrow">The production edge</div>
   <h2>Four disciplines that separate demos from production.</h2>
-  <p class="lead">These are taught inside Crisil's 40 hours, not bolted on: each one is practised in labs, reviewed in consulting clinics and assessed in the applied project.</p>
+  <p class="lead">Taught inside Crisil's 40 hours, not bolted on. Each one is practised in labs, reviewed in consulting clinics and assessed in the applied project.</p>
   <div class="edge">
     <div class="pillars" id="pillars"></div>
     <div>
@@ -435,27 +444,27 @@ table.align td:last-child{white-space:nowrap;color:var(--green-t);font-weight:80
           <div class="layer"><b>Models</b><span>Frontier, reasoning, multimodal and open models</span></div>
         </div>
         <div class="rail e">Evaluation &amp; governance</div>
-        <div class="rail p">Agent Prism · telemetry plane</div>
+        <div class="rail p">Agent Prism · telemetry</div>
       </div>
       <p class="stack-cap">The reference stack participants build across the program. Agent Prism observes every layer and gates promotion to production.</p>
     </div>
   </div>
 </div></section>
 
-<section class="alt" id="alignment"><div class="wrap">
+<section id="alignment"><div class="wrap">
   <div class="eyebrow">Brief alignment</div>
   <h2>Every requirement in Crisil's framework, covered.</h2>
   <table class="align"><thead><tr><th>Crisil requirement</th><th>How this design meets it</th><th>Where</th></tr></thead><tbody id="align"></tbody></table>
 </div></section>
 
-<footer><div class="wrap"><span>Mastery · Generative AI Learning Program · Designed for Crisil by NIIT Enterprise</span><span>40 hrs formal learning + 16 hrs expert consulting = 56 hrs</span></div></footer>
+<footer><div class="wrap"><img class="logo" src="data:image/png;base64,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" alt="NIIT"><span>Mastery · Generative AI Learning Program · Prepared for Crisil</span><span>40 hrs learning + 16 hrs consulting = 56 hrs</span></div></footer>
 
 <script>
 const D = {"modules": [{"n": 1, "brief": "Reference architectures; platform vs application boundaries; reusable capabilities; abstraction layers; provider independence; architectural trade-offs", "hrs": 3, "week": 1, "slug": "enterprise-genai-architecture", "title": "Enterprise GenAI Architecture & Platform Strategy", "why": "Every later module plugs into this blueprint, so participants design the platform before they build on it.", "sessions": [["Reference architecture of an enterprise GenAI platform: gateway, model, knowledge, agent-runtime, evaluation, observability and governance planes", 1], ["Platform vs application boundaries, reusable capabilities, abstraction layers and provider independence (gateway pattern, OpenAI-compatible APIs, Anthropic / Azure OpenAI / Bedrock / open models)", 1], ["Architectural trade-offs: accuracy-latency-cost triangle, build vs buy, data gravity, Architecture Decision Records (ADRs)", 1]], "lab": "Draft the target GenAI platform architecture for a financial-research enterprise and record three ADRs (gateway, vector + graph store, agent runtime).", "artifact": "Reference architecture v1 + ADR log", "outcome": "Define the platform boundary and defend a provider-independent design in front of an architecture board.", "tags": ["harness"]}, {"n": 2, "brief": "Model benchmarking; reasoning and multimodal models; long context; structured outputs; model routing/fallback; adaptation and inference optimization", "hrs": 4, "week": 1, "slug": "advanced-model-systems-engineering", "title": "Advanced Model Systems Engineering", "why": "Choosing a model by leaderboard is a production anti-pattern. This module covers choosing by evidence and routing by cost.", "sessions": [["Task-specific model benchmarking: private benchmarks, contamination, cost-per-correct-answer, latency profiles", 1], ["Reasoning and multimodal models, thinking budgets, long context vs retrieval, context rot, prompt caching", 1], ["Structured outputs: JSON Schema, constrained decoding, tool-call schemas, validate-and-repair loops", 0.5], ["Model routing and fallback: cascades, classifier routers, circuit breakers, provider failover", 0.5], ["Adaptation ladder (prompting, few-shot, LoRA / QLoRA fine-tuning, distillation) and inference optimisation (vLLM, quantisation, speculative decoding, batching, KV cache)", 1]], "lab": "Benchmark three models on financial-document extraction, then ship a router with fallback that hits the accuracy bar at the lowest cost per correct answer.", "artifact": "Model selection scorecard + routing service", "outcome": "Select, route and optimise models from measured evidence, not vendor claims.", "tags": []}, {"n": 3, "brief": "Multimodal ingestion/retrieval; hybrid and multi-stage retrieval; reranking; knowledge graphs; ontology/entity modelling; GraphRAG; vector + graph retrieval; provenance; enterprise implementation and evaluation", "hrs": 8, "week": 2, "slug": "multimodal-rag-graphrag-knowledge-architecture", "title": "Enterprise Multimodal RAG, GraphRAG & Knowledge Architecture", "why": "This is the highest-emphasis module, taught at architecture and implementation depth. Participants leave able to build an enterprise knowledge system, not just explain GraphRAG.", "deep": true, "sessions": [["Block A - Multimodal ingestion: layout-aware parsing of PDFs with tables and charts (Docling / Unstructured), table and chart understanding, vision-language retrieval (ColPali-style late interaction), structural / semantic / parent-child chunking, metadata and ACL propagation, incremental re-indexing", 2], ["Block B - Retrieval engineering: hybrid BM25 + dense, multi-stage retrieval, query rewriting / decomposition / HyDE, cross-encoder reranking, metadata filtering, vector store selection (pgvector, Qdrant, OpenSearch)", 2], ["Block C - Knowledge graphs and GraphRAG: ontology and entity modelling (issuer, instrument, rating, sector, promoter group, event), entity extraction and resolution, property graphs (Neo4j), GraphRAG local / global search with community summaries, LightRAG, guarded Text-to-Cypher, vector + graph fusion", 2], ["Block D - Provenance, evaluation and production: span-level citations, provenance chains, freshness, retrieval metrics (Recall@k, MRR, nDCG), RAG metrics (faithfulness, context precision / recall), agentic RAG, index cost and latency at scale", 2]], "lab": "Build the Credit Intelligence Fabric on public annual reports and rating rationales. Answer multi-hop questions such as 'which issuers share a promoter group with a recently downgraded entity?' with cited evidence, and prove GraphRAG beats vector-only on a scored eval set.", "artifact": "Working retrieval + knowledge-graph service + eval report (vector vs hybrid vs GraphRAG)", "outcome": "Design, implement and evaluate an enterprise retrieval and knowledge architecture with measurable accuracy and full provenance.", "tags": []}, {"n": 4, "brief": "Planning/reasoning; tools; state/memory; orchestration; multi-agent collaboration; MCP/tool interfaces; HITL; deterministic boundaries; failure recovery", "hrs": 6, "week": 3, "slug": "advanced-agentic-multi-agent-systems", "title": "Advanced Agentic & Multi-Agent Systems", "why": "An agent is a model plus a harness. Production quality lives in the harness and the loop, so this module engineers both explicitly.", "sessions": [["Harness Engineering: the seven harness subsystems (loop, tools, context management, safety controls, orchestration, extension surfaces, state) and lessons from production harnesses such as Claude Code, Codex CLI and OpenHands", 1], ["Planning, reasoning & Loop Engineering: ReAct, plan-and-execute and reflection strategies, plan-act-observe loop design, stop conditions, step / token / time / cost budgets, self-verification, retry vs replan, loop and spiral detection, checkpointing and durable, resumable execution", 1.5], ["Tools, MCP and state: narrow typed idempotent tools, MCP servers and clients, SKILL.md skills, hooks, A2A, memory tiers (working, episodic, semantic), context compaction", 1.5], ["Orchestration & multi-agent collaboration: supervisor, hierarchical and hand-off patterns, when NOT to go multi-agent, deterministic workflow boundaries, human-in-the-loop approval gates", 1], ["Failure recovery: agent failure taxonomy, idempotency keys, compensation / saga, partial failure, kill switches", 1]], "lab": "Hand-build a governed research-agent harness with no framework: budgeted loop, MCP tool layer, policy hooks and a HITL gate. Then re-implement it on a framework (LangGraph or Claude Agent SDK) and compare.", "artifact": "Agent harness v1 + loop specification", "outcome": "Engineer agent loops and harnesses that terminate, recover and stay inside deterministic boundaries in production.", "tags": ["loop", "harness"]}, {"n": 5, "brief": "Evaluation architecture; golden datasets; RAG/agent metrics; LLM-as-judge; deterministic evaluation; regression suites; quality gates; failure taxonomy", "hrs": 5, "week": 4, "slug": "evaluation-ai-assurance", "title": "Evaluation, AI Assurance & Systematic Improvement", "why": "Teams that cannot measure quality cannot ship it. Evaluation becomes the gate every change must pass.", "sessions": [["Evaluation architecture: offline, online and CI evaluation, eval-driven development", 1], ["Golden datasets: SME curation, reviewed synthetic generation, slicing, versioning", 1], ["Metrics: RAG metrics, agent task success, tool-call accuracy, trajectory evaluation, LLM-as-judge calibration against humans, deterministic checks", 1.5], ["Regression suites and CI quality gates, failure taxonomy, error-analysis improvement loop", 1.5]], "lab": "Build the golden set for the Credit Intelligence Fabric, calibrate an LLM judge against human labels, and wire a CI quality gate that blocks a seeded regression.", "artifact": "Evaluation harness + CI quality gate", "outcome": "Establish evaluation, regression and AI-assurance frameworks that decide releases with evidence.", "tags": ["loop", "telemetry"]}, {"n": 6, "brief": "Identity/access; prompt/tool attacks; data protection; permissions; policy enforcement; segregation of duties; provenance; auditability; autonomy boundaries", "hrs": 4, "week": 4, "slug": "ai-security-governance-controlled-autonomy", "title": "AI Security, Governance & Controlled Autonomy", "why": "Autonomy is granted, not assumed. Participants define the controls that let regulated enterprises say yes.", "sessions": [["Threat modelling: OWASP Top 10 for LLM and agentic applications, MITRE ATLAS, direct and indirect prompt injection, MCP tool poisoning, data exfiltration", 1], ["Identity and access: agent identity, on-behalf-of auth, least-privilege tool scopes, secrets, segregation of duties", 1], ["Data protection & policy enforcement: permissions, input / output guardrails, policy-as-code, PII redaction, data residency, provenance and audit trails", 1], ["Controlled autonomy: autonomy levels, tool risk tiers, staging-to-production certification gate in Agent Prism, kill switches", 1]], "lab": "Red-team the Module 4 agent with a poisoned document, add layered defences, and get it certified for production through the Agent Prism tier gate.", "artifact": "Threat model + control matrix + certification record", "outcome": "Define the technical controls for secure, auditable and governed autonomy.", "tags": ["prism", "harness"]}, {"n": 7, "brief": "Tracing; observability; SLOs; latency/concurrency; caching; resilience; capacity planning; routing; cost and performance optimization", "hrs": 5, "week": 5, "slug": "genaiops-reliability-performance-economics", "title": "GenAIOps, Reliability, Performance & Economics", "why": "In production, what you cannot see you cannot fix. Agent telemetry turns every run into evidence.", "sessions": [["Tracing & observability through Agent Telemetry: OpenTelemetry GenAI semantic conventions, traces and spans for LLM, tool and retrieval calls, trajectory capture, what to log and what never to log", 1.5], ["Agent Prism hands-on: zero-code gateway capture, Control Score (success, budget efficiency, latency, autonomy, guardrails, retries), Provider Scorecard, Cost Leak Radar, audit trail", 1.5], ["Reliability: SLOs for GenAI (TTFT, p95 latency, task success), concurrency and rate limits, prompt / semantic caching, resilience, capacity planning", 1], ["Economics: cost per task, token budgets, cost-aware routing, batch APIs, GenAI FinOps", 1]], "lab": "Put the agent behind Agent Prism, inject load and a retry spiral, diagnose it from telemetry, then cut cost per task by 30% or more without dropping the eval score.", "artifact": "SLO sheet + telemetry dashboard + cost-optimisation report", "outcome": "Operate GenAI systems against SLOs and improve accuracy, latency, reliability and economics with telemetry.", "tags": ["telemetry", "prism", "loop"]}, {"n": 8, "brief": "APIs/SDKs/tool interfaces; reusable contracts; interoperability; versioning; lifecycle management; developer experience", "hrs": 2, "week": 3, "slug": "reusable-ai-capability-platform-engineering", "title": "Reusable AI Capability & Platform Engineering", "why": "One team's success becomes every team's starting point.", "sessions": [["Capability contracts: APIs, SDKs and MCP tool interfaces, versioning of prompts / models / tools, lifecycle management", 1], ["Interoperability, internal capability catalogue, golden paths and developer experience", 1]], "lab": "Package the retrieval service as a versioned MCP server + SDK and publish it to a capability catalogue.", "artifact": "Capability contract + catalogue entry", "outcome": "Convert successful implementations into reusable enterprise patterns other teams adopt.", "tags": ["harness"]}, {"n": 9, "brief": "Integrated architecture challenge; trade-off analysis; design review; production-readiness assessment", "hrs": 3, "week": 5, "slug": "enterprise-architecture-studio", "title": "Enterprise Architecture Studio", "why": "This is the final rehearsal for real production work: integrated design under real constraints, reviewed like a real board.", "sessions": [["Integrated architecture challenge under regulatory, latency and budget constraints", 1], ["Trade-off analysis and peer design review", 1], ["Production-readiness assessment against the NIIT readiness gates", 1]], "lab": "Teams design and defend an end-to-end capability in front of an architecture review board.", "artifact": "Architecture review pack", "outcome": "Conduct architecture reviews and give technical direction to delivery teams.", "tags": ["telemetry", "harness"]}], "consulting": [["C1", "Architecture baseline review", "Review participants' current GenAI estate against the Module 1 reference architecture", 1], ["C2", "Retrieval design clinic", "Ingestion, chunking and hybrid retrieval choices on real document sets", 2], ["C3", "Ontology & knowledge-graph clinic", "Entity model, resolution strategy and GraphRAG fit-for-purpose review", 2], ["C4", "Harness & loop review", "Loop budgets, stop conditions, tool contracts and HITL boundaries in team agents", 3], ["C5", "Evaluation & quality-gate clinic", "Golden sets, judge calibration and CI gates on project code", 4], ["C6", "Threat-model review", "Red-team findings and control matrix for project agents", 4], ["C7", "Telemetry & cost review in Agent Prism", "Read live traces, Control Scores and cost leaks of project agents", 5], ["C8", "Production-readiness board", "Go / no-go review of applied projects against readiness gates", 7]], "pillars": [{"id": "loop", "name": "Loop Engineering", "line": "Agents that stop, recover and stay on budget.", "body": "Design the plan-act-observe loop as an engineered artefact with explicit budgets, stop conditions, self-verification, spiral detection and resumable checkpoints.", "where": "Module 4 · Module 5 · Module 7 · Clinic C4"}, {"id": "harness", "name": "Harness Engineering", "line": "Model + harness = agent.", "body": "Engineer the runtime around the model (tools, context, safety controls, orchestration, extension surfaces, state) using patterns from production harnesses like Claude Code and Codex CLI.", "where": "Module 1 · Module 4 · Module 6 · Module 8 · Clinic C4"}, {"id": "telemetry", "name": "Agent Telemetry", "line": "Every run becomes evidence.", "body": "Instrument agents with OpenTelemetry GenAI conventions: traces for every LLM, tool and retrieval call, trajectory capture and SLOs that matter for agents.", "where": "Module 5 · Module 7 · Module 9 · Clinic C7"}, {"id": "prism", "name": "Agent Prism", "line": "See. Compare. Control.", "body": "A hands-on control plane: zero-code capture, a 0-100 Control Score, a Provider Scorecard, a Cost Leak Radar and a staging-to-production certification gate by tool-risk tier.", "where": "Module 6 · Module 7 · Applied Project · Clinic C7"}], "outcomes": [["Architect", "Define enterprise GenAI, RAG and agentic reference architectures."], ["Engineer", "Build reusable AI capabilities, integration patterns and platform components."], ["Evaluate", "Establish systematic evaluation, regression and AI-assurance frameworks."], ["Secure & Govern", "Define technical controls for secure, auditable and governed autonomy."], ["Optimize", "Improve accuracy, latency, reliability, scalability and economics."], ["Standardize", "Convert successful implementations into reusable enterprise patterns."], ["Guide", "Conduct architecture reviews and provide technical direction to delivery teams."], ["Evolve", "Assess emerging techniques and introduce them through controlled engineering practices."]], "alignment": [["Mastery objective: architect, validate, standardize and scale, not just build apps", "Every module ends in a reusable production artefact; the project must be adoptable by multiple delivery teams", "§1 · §8"], ["Personas: Senior AI Engineers and Agentic AI Solutions Architects", "Expected capabilities quoted verbatim; engineer build-path and architect review-path in every lab", "§2"], ["40 hrs formal + 16 hrs consulting = 56 hrs", "Exact split kept; consulting as 8 x 2-hr clinics, no extra lectures", "§3 · §7"], ["Eight mastery outcomes (Architect ... Evolve)", "Each outcome mapped to the module artefacts that evidence it", "§3"], ["Nine modules with stated content and hours", "Module scope and hours unchanged; Crisil key learning content shown on every module card", "§4"], ["Preserve stated depth and hands-on intent; no introductory substitutes", "Every module has a hands-on lab and a production artefact; no foundation content", "§4"], ["Highest emphasis: 8-hr Multimodal RAG + GraphRAG, then 6-hr Agentic", "Weighting kept; RAG delivered as 4 x 2-hr implementation blocks with a scored GraphRAG vs vector proof", "§4 · §5"], ["Deep dive at architecture + implementation depth", "Working retrieval + knowledge-graph service per participant, evaluated on a golden set", "§5"], ["Less classroom, more architecture, experimentation, measurement and peer review", "30 / 70 split; Brief, Build, Measure, Review cycle in every module", "§6"], ["Consulting on actual or representative challenges, aligned to learning", "Each clinic follows its module and works on Crisil or anchor-case problems", "§7"], ["Project: listed themes, 7 minimum deliverables, review standard", "Themes, deliverables and review standard reproduced as specified, plus 6 readiness gates", "§8"], ["Production-ready graduates (NIIT ask)", "Loop Engineering, Harness Engineering, Agent Telemetry and Agent Prism inside M4-M7, clinics and gates", "Production Edge"]]};
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const TAG = {loop:'Loop Eng.', harness:'Harness Eng.', telemetry:'Agent Telemetry', prism:'Agent Prism'};
-const PAL = ['#2B3A55','#0061B4','#C2255C','#5B3FD1','#0A7A3D','#B86E00','#0B5A8C','#3B4A63','#1D7F86'];
-const fmtH = h => (h % 1 ? h.toFixed(1) : h) + 'h';
+const TAG = {loop:'Loop Engineering', harness:'Harness Engineering', telemetry:'Agent Telemetry', prism:'Agent Prism'};
+const PAL = ['#DCE9F6','#CFE1F3','#F6D6E2','#E2DDF8','#D4EEDF','#F6E4CC','#D9EAF5','#E9ECF0','#D6EDEA'];
+const fmtH = h => (h % 1 ? h.toFixed(1) : h) + ' h';
 const $ = id => document.getElementById(id);
 
 $('pillars').innerHTML = D.pillars.map(p => `
@@ -483,16 +492,16 @@ $('mods').innerHTML = D.modules.map(m => `
     <summary><div class="num">${m.n}</div>
       <div><div class="ttl">${esc(m.title)}</div><div class="why">${esc(m.why)}</div>
         <div class="brief"><b>Crisil brief</b>${esc(m.brief)}</div>
-        <div class="tags">${m.deep ? '<span class="tag deep">★ Strategic deep dive</span>' : ''}${m.tags.map(t => `<span class="tag t-${t}">${TAG[t]}</span>`).join('')}</div></div>
-      <div class="hrs"><b>${m.hrs}</b> hrs<span class="chev">⌄</span><span>Week ${m.week}</span></div></summary>
+        <div class="tags">${m.deep ? '<span class="tag deep">Strategic deep dive</span>' : ''}${m.tags.map(t => `<span class="tag t-${t}">${TAG[t]}</span>`).join('')}</div></div>
+      <div class="hrs"><b>${m.hrs}</b> hrs<span>Week ${m.week}</span><span class="open">See details ↓</span></div></summary>
     <div class="body">
       <div><div class="lbl">What is taught</div><ul class="sess">${m.sessions.map(s => {
         const [h, t] = split(s[0]);
         return `<li><span>${h ? `<strong>${esc(h)}</strong> · ` : ''}${esc(t)}</span><em>${fmtH(s[1])}</em></li>`; }).join('')}</ul></div>
       <div>
-        <div class="box lab"><div class="lbl">Hands-on lab</div><p>${esc(m.lab)}</p></div>
-        <div class="box art"><div class="lbl">Production artefact</div><p>${esc(m.artifact)}</p></div>
-        <div class="box out"><div class="lbl">Expected outcome</div><p>${esc(m.outcome)}</p></div>
+        <div class="box"><div class="lbl">Hands-on lab</div><p>${esc(m.lab)}</p></div>
+        <div class="box"><div class="lbl">What they build</div><p>${esc(m.artifact)}</p></div>
+        <div class="box out2"><div class="lbl">Expected outcome</div><p>${esc(m.outcome)}</p></div>
       </div>
     </div>
   </details>`).join('');
@@ -500,7 +509,7 @@ $('mods').innerHTML = D.modules.map(m => `
 const m3 = D.modules.find(m => m.n === 3);
 $('blocks').innerHTML = m3.sessions.map(s => {
   const [h, t] = split(s[0]); const i = t.indexOf(':');
-  return `<div class="blk"><div class="k">${esc(h)} · ${fmtH(s[1])}</div><b>${esc(t.slice(0, i))}</b><p>${esc(t.slice(i + 1).trim())}</p></div>`;
+  return `<div class="blk"><span class="k">${esc(h)} · ${fmtH(s[1])}</span><b>${esc(t.slice(0, i))}</b><p>${esc(t.slice(i + 1).trim())}</p></div>`;
 }).join('');
 
 $('clinics').innerHTML = D.consulting.map(c => `
@@ -508,7 +517,7 @@ $('clinics').innerHTML = D.consulting.map(c => `
 
 const EV = {Architect:'M1 · M9', Engineer:'M2 · M4 · M8', Evaluate:'M5', 'Secure & Govern':'M6', Optimize:'M2 · M7', Standardize:'M8', Guide:'M9 · C8', Evolve:'M2 · M4'};
 $('outs').innerHTML = D.outcomes.map(o => `
-  <div class="out"><div class="v">${esc(o[0])}</div><p>${esc(o[1])}</p><div class="ev">Evidence: <b>${EV[o[0]]}</b> artefacts</div></div>`).join('');
+  <div class="out"><div class="v">${esc(o[0])}</div><p>${esc(o[1])}</p><div class="ev">Evidenced by <b>${EV[o[0]]}</b></div></div>`).join('');
 
 $('align').innerHTML = D.alignment.map(r => `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('');
 </script>
